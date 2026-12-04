@@ -1,0 +1,9 @@
+yfinance
+pandas>=2.2
+numpy
+scipy
+statsmodels
+arch
+matplotlib
+lxml
+streamlit>=1.68

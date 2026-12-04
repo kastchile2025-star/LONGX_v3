@@ -1,0 +1,14 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datos descargados y resultados: el modelo los regenera en cada corrida
+datos/cache/
+salidas/
+# Registro local de las proyecciones de cada día (lo escribe el panel)
+datos/seguimiento/
+
+# Configuración local
+.streamlit/secrets.toml
+.claude/settings.local.json

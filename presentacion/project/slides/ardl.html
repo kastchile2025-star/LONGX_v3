@@ -1,0 +1,21 @@
+<section id="ardl" class="dark">
+<div class="head">
+<p class="eyebrow">Módulo 4 · Diagnóstico del ARDL</p>
+<h2>El ARDL explica poco y casi nada es significativo</h2>
+</div>
+<div class="stats3">
+<div class="stat"><p class="num-md">0,37</p><p class="lab">R²</p></div>
+<div class="stat"><p class="num-md">0,21</p><p class="lab">R² ajustado</p></div>
+<div class="stat"><p class="num-md">1 de 16</p><p class="lab">coeficientes significativos al 5 %</p></div>
+</div>
+<table class="tbl">
+<tr><th style="width:30%">Variable</th><th style="width:11%;text-align:right">Coef.</th><th style="width:11%;text-align:right">p-valor</th><th style="width:48%">Lectura</th></tr>
+<tr><td>Retorno BTC (t−1)</td><td style="text-align:right">0,26</td><td style="text-align:right">0,021</td><td>Inercia: el único significativo al 5 %</td></tr>
+<tr><td>ΔDXY (t)</td><td style="text-align:right">−2,19</td><td style="text-align:right">0,075</td><td>Dólar más fuerte, BTC más débil (solo al 10 %)</td></tr>
+<tr><td>ΔExpectativas Fed (t−2)</td><td style="text-align:right">−0,27</td><td style="text-align:right">0,070</td><td>Alzas esperadas restan con 2 meses de rezago (10 %)</td></tr>
+<tr><td>ΔSpread 10Y−5Y (t−1)</td><td style="text-align:right">0,44</td><td style="text-align:right">0,124</td><td>No significativo</td></tr>
+<tr><td>Δ5Y y ΔM2, todos los rezagos</td><td style="text-align:right">—</td><td style="text-align:right">&gt; 0,40</td><td>Sin efecto detectable</td></tr>
+</table>
+<p class="foot">LongX · Avance del modelo BTC vs. Fed · 2 dic 2026</p>
+<aside>82 observaciones mensuales y 17 parámetros. El modelo está en diferencias, así que no estima relaciones de largo plazo: eso requiere el ECM en niveles.</aside>
+</section>

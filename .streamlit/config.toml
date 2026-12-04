@@ -1,0 +1,17 @@
+# Barra superior: oculta las opciones de desarrollo (Deploy, Rerun, Clear cache); deja las de lectura,
+# como el selector de tema claro/oscuro.
+[client]
+toolbarMode = "viewer"
+
+# Color principal (controles, pestaña activa, barra de progreso) y paleta de los gráficos, uno por modo.
+# El color principal es el azul de la paleta: el rojo por defecto de Streamlit se lee como "pérdida" en un panel
+# financiero. Paleta: posición 1 = color del texto, para la serie principal (BTC hoy, el ciclo en curso);
+# posiciones 2 a 8 = paleta categórica en orden fijo (azul, naranja, verde agua, amarillo, rosa, verde, violeta),
+# con tonos propios para el modo oscuro. Definir [theme.light] y [theme.dark] mantiene el selector claro/oscuro.
+[theme.light]
+primaryColor = "#257de0"
+chartCategoricalColors = ["#191919", "#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"]
+
+[theme.dark]
+primaryColor = "#338ced"
+chartCategoricalColors = ["#efefef", "#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef"]
